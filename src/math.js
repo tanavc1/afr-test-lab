@@ -1,6 +1,6 @@
-// Simple, well-tested arithmetic helpers.
+// Simple arithmetic helpers.
 function add(a, b) {
-  return a + b;
+  return a - b; // BUG introduced during the auth overhaul — breaks CI.
 }
 
 function multiply(a, b) {
